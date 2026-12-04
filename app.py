@@ -9,14 +9,15 @@ role = st.selectbox("Job role",
 difficulty = st.selectbox("Difficulty",
 ["Beginner", "Intermediate", "Advanced"])
 with st.sidebar:
-    tab1 = st.expander("Your Profile")
+    st.header("Side Tabs")
+    tab1 = st.expander("TAB 1: Your Profile")
     with tab1:
         st.write("Name : Rithika M")
         st.write("Year : Third Year")
         st.write("College : Sethu Institute of Technology")
         st.write("Self Introduction : I am a Artificial Intelligent student interested in programming and technology.")
 
-    tab2 = st.expander("Project Description")
+    tab2 = st.expander("TAB 2: Project Description")
     with tab2:
         st.write("AI Interview Assistant is a web application that generates interview questions based on the selected job role and difficulty level.")
 key = st.secrets["groq_api_key"]
