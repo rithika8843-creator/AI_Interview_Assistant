@@ -12,9 +12,9 @@ with st.sidebar:
     tab1 = st.expander("Your Profile")
     with tab1:
         st.write("Name : Rithika M")
-        st.write("Year : Final Year")
-        st.write("College : Your College Name")
-        st.write("Self Introduction : I am a Computer Science student interested in programming and technology.")
+        st.write("Year : Third Year")
+        st.write("College : Sethu Institute of Technology")
+        st.write("Self Introduction : I am a Artificial Intelligent student interested in programming and technology.")
 
     tab2 = st.expander("Project Description")
     with tab2:
